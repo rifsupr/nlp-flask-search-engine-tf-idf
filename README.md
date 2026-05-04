@@ -37,7 +37,7 @@ Jika kolom berbeda, sistem akan mencoba mendeteksi kolom teks secara otomatis.
    Buka browser dan akses:
    [http://127.0.0.1:5000](http://127.0.0.1:5000)
 
-## 💡 Troubleshooting
+## Troubleshooting
 Jika Anda menemui error `ValueError: empty vocabulary`, pastikan:
 1. Dataset tidak kosong.
 2. Kolom dataset yang dibaca mengandung teks (bukan hanya angka atau simbol).
