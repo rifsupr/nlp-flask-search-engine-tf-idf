@@ -1,15 +1,15 @@
-# 🔎 Flask Search Engine (TF-IDF & Inverted Index)
+# Flask Search Engine (TF-IDF & Inverted Index)
 
 Proyek ini adalah implementasi mesin pencarian sederhana menggunakan Python, Flask, dan teknik NLP (Natural Language Processing) yaitu **TF-IDF** serta **Inverted Index**. Mesin pencari ini memungkinkan pengguna untuk mencari dokumen berdasarkan relevansi kata kunci.
 
-## 🚀 Fitur
+## Fitur
 - **Preprocessing Teks**: Pembersihan data (lowercase, removal of non-alphabetic characters).
 - **Inverted Index**: Mempercepat proses pencarian kata kunci.
 - **TF-IDF Vectorization**: Menghitung bobot kata dalam dokumen.
 - **Cosine Similarity**: Mengukur tingkat kemiripan antara query dan dokumen untuk perangkian (ranking).
 - **Web Interface**: Antarmuka berbasis Flask yang responsif.
 
-## 🛠️ Instalasi
+## Instalasi
 
 Pastikan Anda memiliki Python terinstal. Kemudian, instal library yang dibutuhkan:
 
@@ -17,14 +17,14 @@ Pastikan Anda memiliki Python terinstal. Kemudian, instal library yang dibutuhka
 pip install flask pandas scikit-learn
 ```
 
-## 📂 Struktur Dataset
+## Struktur Dataset
 Project ini menggunakan dataset dalam format CSV (`datasets/dataset.csv`). Dataset harus memiliki kolom:
 - `title`: Judul dokumen/berita.
 - `content`: Isi konten dokumen.
 
 Jika kolom berbeda, sistem akan mencoba mendeteksi kolom teks secara otomatis.
 
-## 🏃 Cara Menjalankan
+## Cara Menjalankan
 
 1. **Build Index & Jalankan Server**:
    Jalankan file `main.py`. Pada saat pertama kali dijalankan, script akan otomatis membangun index dari dataset.
